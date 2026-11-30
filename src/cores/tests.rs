@@ -412,3 +412,10 @@ fn with_tessera_the_fixed_list_decides_before_launch() {
         "la configuración queda intacta"
     );
 }
+
+#[test]
+fn tessera_axis_supports_mega_cd() {
+    assert_eq!(tessera_axis("Mega-CD"), CoreAxis::Usable);
+    assert_eq!(tessera_axis("Sega CD"), CoreAxis::Usable);
+    assert!(matches!(tessera_axis("N64"), CoreAxis::Unusable(_)));
+}

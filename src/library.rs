@@ -102,6 +102,7 @@ impl PackStatus {
 pub fn platform_id(name: &str) -> Option<&'static str> {
     Some(match name {
         "Mega Drive" => "megadrive",
+        "Mega-CD" | "Sega CD" => "megacd",
         "Master System" => "mastersystem",
         "SNES" => "snes",
         "NES" => "nes",
