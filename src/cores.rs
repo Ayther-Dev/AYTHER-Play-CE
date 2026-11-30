@@ -222,6 +222,8 @@ pub const TESSERA_PLATFORMS: &[&str] = &[
     "SG-1000",
     "Mega-CD",
     "Sega CD",
+    "Sega Pico",
+    "Pico",
 ];
 
 /// Spec 008 (RF-9.9, TP-310.6/310.8): con Tessera no hay archivo que sondear;

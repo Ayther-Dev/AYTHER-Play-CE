@@ -103,6 +103,7 @@ pub fn platform_id(name: &str) -> Option<&'static str> {
     Some(match name {
         "Mega Drive" => "megadrive",
         "Mega-CD" | "Sega CD" => "megacd",
+        "Sega Pico" | "Pico" => "pico",
         "Master System" => "mastersystem",
         "SNES" => "snes",
         "NES" => "nes",
