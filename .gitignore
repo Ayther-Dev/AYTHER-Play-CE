@@ -51,3 +51,5 @@ Desktop.ini
 *.log
 *.tmp
 *.temp
+
+tile_catalog.toml
